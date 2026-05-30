@@ -113,8 +113,8 @@ const props = defineProps({
 .deck-cards {
   width: 90px;
   height: 130px;
-  background: linear-gradient(135deg, #6b3ec9, #2d0d6e);
-  border: 2px solid #3a1a7a;
+  background: url('/card-back.jpeg') center/cover no-repeat;
+  border: 2px solid #9a1a1e;
   border-radius: 6px;
   position: relative;
   box-shadow: 0 4px 12px rgba(0,0,0,.5);
@@ -125,8 +125,8 @@ const props = defineProps({
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, #6b3ec9, #2d0d6e);
-  border: 2px solid #3a1a7a;
+  background: url('/card-back.jpeg') center/cover no-repeat;
+  border: 2px solid #9a1a1e;
   border-radius: 6px;
   transform: translate(-3px, -3px);
   z-index: -1;
@@ -136,8 +136,8 @@ const props = defineProps({
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, #5a33a8, #250b5c);
-  border: 2px solid #3a1a7a;
+  background: url('/card-back.jpeg') center/cover no-repeat;
+  border: 2px solid #9a1a1e;
   border-radius: 6px;
   transform: translate(-6px, -6px);
   z-index: -2;
