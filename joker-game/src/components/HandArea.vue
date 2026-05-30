@@ -75,11 +75,11 @@ function toggleCard(id) {
   display: flex;
   flex-direction: column;
   padding: 12px 16px 10px;
-  padding-top: 36px;
+  padding-top: 12px;
   gap: 10px;
   background: rgba(10, 20, 56, 0.6);
   border-top: 1px solid rgba(74,107,255,.15);
-  overflow: hidden;
+  overflow: visible;
   box-sizing: border-box;
   height: 100%;
 }
@@ -110,8 +110,9 @@ function toggleCard(id) {
   align-items: flex-end;
   justify-content: center;
   flex: 1;
+  padding-top: 36px;
   padding-bottom: 8px;
-  overflow: hidden;
+  overflow: visible;
 }
 
 /* 操作按钮行 */

@@ -593,9 +593,10 @@ html, body {
 .main-area {
   flex: 1;
   display: grid;
-  grid-template-rows: 230px 1fr 280px;
+  grid-template-rows: 230px 1fr minmax(300px, auto);
   min-width: 0;
-  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: auto;
   position: relative;
 }
 

@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Env
+.env*
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+
+# Node
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# Local dev
+*.local
